@@ -1,0 +1,35 @@
+# Manipulación de datos y cálculo numérico
+numpy==2.6.0
+pandas==3.1.2
+scipy==1.18.1
+
+# Visualización (EDA y gráficas para la memoria)
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Machine Learning clásico, pipelines, validación y métricas
+scikit-learn==1.10.0
+
+# Manejo de desbalanceo de clases (SMOTE, undersampling, etc.)
+imbalanced-learn==0.14.2
+
+# Modelos de ensamble avanzados (Gradient Boosting)
+xgboost==3.5.0
+lightgbm==4.7.0
+catboost==1.2.10
+
+# Validación estratificada para clasificación multietiqueta (Parte 2)
+iterative-stratification==0.1.9
+
+# Optimización de hiperparámetros
+optuna==5.1.0
+
+# Interpretabilidad de modelos (conclusiones cualitativas y cuantitativas)
+shap==0.54.1
+
+# Tests estadísticos y comparaciones post-hoc (Parte 3 opcional)
+statsmodels==0.15.0
+scikit-posthocs==0.20.0
+
+# Soporte para Jupyter Notebooks
+ipykernel==7.4.0
